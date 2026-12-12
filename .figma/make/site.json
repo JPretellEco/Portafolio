@@ -1,0 +1,11 @@
+{
+  "title": "Portafolio JPretellML",
+  "description": "Explora la trayectoria, proyectos y publicaciones de un ingeniero de machine learning, con enlaces a su trabajo y tecnologías clave.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
